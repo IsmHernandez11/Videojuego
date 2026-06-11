@@ -1,0 +1,184 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* 🌐 NAVBAR */
+nav {
+  background: #111827;
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+/* 📦 CONTENEDORES GENERALES */
+.contenedor {
+  padding: 20px;
+}
+
+/* 🎮 TITULOS */
+h1, h2 {
+  text-align: center;
+  color: #111827;
+}
+
+/* 📋 TABLA */
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tabla th, .tabla td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.tabla th {
+  background: #111827;
+  color: white;
+}
+
+/* 🖼️ PORTADA */
+.portada {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* 🏷️ TAGS */
+.tag {
+  background: #e5e7eb;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+/* 💰 PRECIO */
+.precio {
+  font-weight: bold;
+  color: #16a34a;
+}
+
+/* 📊 ESTADO */
+.estado {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.disponible {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.agotado {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* 📈 PROGRESO */
+.porcentaje {
+  margin-left: 8px;
+  font-size: 12px;
+}
+
+/* 🎮 BOTONES */
+button {
+  border: none;
+  padding: 8px 12px;
+  margin: 3px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.btn-editar {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-eliminar {
+  background: #ef4444;
+  color: white;
+}
+
+/* 🧾 FORMULARIO */
+.form-container {
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+input:focus, textarea:focus {
+  border: 2px solid #4f46e5;
+  outline: none;
+}
+
+/* 🔴 ERRORES */
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+/* 🔔 TOAST (ya lo tienes pero lo dejo aquí por si acaso) */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #22c55e;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 9999;
+  animation: fade 0.3s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ❌ 404 */
+.not-found {
+  text-align: center;
+  margin-top: 50px;
+  color: #ef4444;
+}

@@ -1,0 +1,168 @@
+.contenedor {
+  width: 98%;
+  margin: 20px auto;
+}
+
+.contenedor h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.tabla-contenedor {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabla thead {
+  background: #071a3d;
+  color: white;
+}
+
+.tabla th {
+  padding: 16px 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.tabla td {
+  padding: 12px 8px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+.tabla tbody tr:hover {
+  background: #f8fafc;
+  transition: 0.3s;
+}
+
+/* Imagen */
+.portada {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Géneros */
+.tag {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Precio */
+.precio {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* Estados */
+.estado {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.disponible {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.agotado {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Barra progreso */
+progress {
+  width: 90px;
+  height: 10px;
+  display: block;
+  margin: 0 auto 5px;
+}
+
+.porcentaje {
+  font-size: 12px;
+  font-weight: bold;
+  color: #475569;
+}
+
+/* Sinopsis */
+.tabla td:nth-child(10) {
+  max-width: 220px;
+  line-height: 1.5;
+}
+
+/* Botones */
+.btn-editar,
+.btn-eliminar {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 3px;
+  transition: all 0.3s ease;
+}
+
+.btn-editar {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-editar:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.btn-eliminar {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Título más limpio */
+.tabla td:nth-child(2) {
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .tabla {
+    font-size: 12px;
+  }
+
+  .portada {
+    width: 50px;
+    height: 50px;
+  }
+
+  .btn-editar,
+  .btn-eliminar {
+    padding: 6px;
+    font-size: 11px;
+  }
+}
